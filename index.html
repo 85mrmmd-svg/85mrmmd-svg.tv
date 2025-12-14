@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تلوزیون ایران + ماهواره</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 30px;
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #eaeaea;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .description {
+            color: #7f8c8d;
+            font-size: 1.1rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .words-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+        
+        .word-item {
+            background: linear-gradient(135deg, #f9f9f9 0%, #ffffff 100%);
+            border-radius: 12px;
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid #eee;
+        }
+        
+        .word-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+        
+        .word {
+            font-size: 2.8rem;
+            font-weight: 700;
+            color: #3498db;
+            margin-bottom: 15px;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+        }
+        
+        .word-link {
+            display: inline-block;
+            font-size: 1rem;
+            color: #e74c3c;
+            background-color: #fff5f5;
+            padding: 10px 15px;
+            border-radius: 8px;
+            border: 1px solid #e74c3c;
+            word-break: break-all;
+            direction: ltr;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            width: 100%;
+        }
+        
+        .word-link:hover {
+            background-color: #e74c3c;
+            color: white;
+            transform: scale(1.05);
+        }
+        
+        .instructions {
+            background-color: #f8f9fa;
+            padding: 25px;
+            border-radius: 12px;
+            margin-top: 40px;
+            border-right: 5px solid #3498db;
+        }
+        
+        .instructions h3 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+        }
+        
+        .instructions ol {
+            padding-right: 20px;
+            color: #555;
+        }
+        
+        .instructions li {
+            margin-bottom: 10px;
+            line-height: 1.7;
+        }
+        
+        .instructions code {
+            background-color: #eef;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: monospace;
+            color: #2c3e50;
+        }
+        
+        .highlight {
+            background-color: #fffacd;
+            padding: 2px 5px;
+            border-radius: 3px;
+            font-weight: bold;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            color: #7f8c8d;
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 768px) {
+            .words-container {
+                grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+                gap: 15px;
+            }
+            
+            .word {
+                font-size: 2.2rem;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .words-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .container {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>یاریوگ تی وی</h1>
+            <h1>تلوزیون ایران+ماهواره</h1>
+            <p class="description">شامل ۳۷ شبکه </p>
+        </header>
+        
+        <div class="words-container">
+            <!-- کلمه 1 -->
+            <div class="word-item">
+                <div class="word">شبکه یک</div>
+                <a href="https://cdn.telewebion.com/tv1/live/720p/index.m3u8" class="word-link" target="_blank">
+                    اینجا کلیک کنید1
+                </a>
+            </div>
+            
+            <!-- کلمه 2 -->
+            <div class="word-item">
+                <div class="word">شبکه دو</div>
+                <a href="https://cdn.telewebion.com/tv2/live/720p/index.m3u8" class="word-link" target="_blank">
+                    اینجا کلیک کنید2
+                </a>
+            </div>
+            
+            <!-- کلمه 3 -->
+            <div class="word-item">
+                <div class="word">شبکه سه</div>
+                <a href="https://cdn.telewebion.com/tv3/live/720p/index.m3u8" class="word-link" target="_blank">
+                    اینجا کلیک کنید3
+                </a>
+            </div>
+            
+            <!-- کلمه 4 -->
+            <div class="word-item">
+                <div class="word">شبکه پنج</div>
+                <a href="https://cdn.telewebion.com/tehran/live/720p/index.m3u8" class="word-link" target="_blank">
+                    اینجا کلیک کنید4
+                </a>
+            </div>
+            
+            <!-- کلمه 5 -->
+            <div class="word-item">
+                <div class="word">شبکه خبر</div>
+                <a href="https://cdn.telewebion.com/irinn/live/720p/index.m3u8" class="word-link" target="_blank">
+                    اینجا کلیک کنید5
+                </a>
+            </div>
+            
+            <!-- کلمه 6 -->
+            <div class="word-item">
+                <div class="word">آی فیلم</div>
+                <a href="https://cdn.telewebion.com/ifilm/live/720p/index.m3u8" class="word-link" target="_blank">
+                    اینجا کلیک کنید6
+                </a>
+            </div>
+            
+            <!-- کلمه 7 -->
+            <div class="word-item">
+                <div class="word">نسیم</div>
+                <a href="https://cdn.telewebion.com/nasim/live/720p/index.m3u8" class="word-link" target="_blank">
+                    اینجا کلیک کنید7
+                </a>
+            </div>
+            
+            <!-- کلمه 8 -->
+            <div class="word-item">
+                <div class="word">نمایش</div>
+                <a href="https://cdn.telewebion.com/namayesh/live/720p/index.m3u8" class="word-link" target="_blank">
+                    اینجا کلیک کنید8
+                </a>
+            </div>
+            
+            <!-- کلمه 9 -->
+            <div class="word-item">
+                <div class="word">ورزش</div>
+                <a href="https://cdn.telewebion.com/varzesh/live/720p/index.m3u8" class="word-link" target="_blank">
+                    اینجا کلیک کنید9
+                </a>
+            </div>
+
+            <div class="word-item">
+                <div class="word">بی بی سی فارسی</div>
+                <a href="https://vs-hls-pushb-ww-live.akamaized.net/x=3/i=urn:bbc:pips:service:bbc_persian_tv/pc_hd_abr_v2_akamai_hls_live.m3u8" class="word-link" target="_blank">
+                    اینجا کلیک کنید10
+                </a>
+            </div>
+            <div class="word-item">
+                <div class="word">جم ریور</div>
+                <a href="https://stream-live.gemonline.tv/live/river/index.m3u8" class="word-link" target="_blank">
+                    اینجا کلیک کنید11
+                </a>
+            </div>
+            <div class="word-item">
+                <div class="word">جم روبیکس</div>
+                <a href="https://stream-live.gemonline.tv/live/rubix/index.m3u8" class="word-link" target="_blank">
+                    اینجا کلیک کنید12
+                </a>
+            </div>
+            <div class="word-item">
+                <div class="word">جم سریال</div>
+                <a href="https://stream-live.gemonline.tv/live/gemseries/index.m3u8" class="word-link" target="_blank">
+                    اینجا کلیک کنید13
+                </a>
+            </div>
+            <div class="word-item">
+                <div class="word">جم بالیوود</div>
+                <a href="https://stream-live.gemonline.tv/live/gembollywood/index.m3u8" class="word-link" target="_blank">
+                    اینجا کلیک کنید14
+                </a>
+            </div>
+            <div class="word-item">
+                <div class="word">جم دراما</div>
+                <a href="https://stream-live.gemonline.tv/live/gemdrama/index.m3u8" class="word-link" target="_blank">
+                    اینجا کلیک کنید15
+                </a>
+            </div>
+            <div class="word-item">
+                <div class="word">جم جونیور</div>
+                <a href="https://stream-live.gemonline.tv/live/gemjunior/index.m3u8" class="word-link" target="_blank">
+                    اینجا کلیک کنید16
+                </a>
+            </div>
+            <div class="word-item">
+                <div class="word">جم مکس</div>
+                <a href="https://stream-live.gemonline.tv/live/gemmaxx/index.m3u8" class="word-link" target="_blank">
+                    اینجا کلیک کنید17
+                </a>
+            </div>
+            <div class="word-item">
+                <div class="word">جم فیلم</div>
+                <a href="https://stream-live.gemonline.tv/live/gemfilm/index.m3u8" class="word-link" target="_blank">
+                    اینجا کلیک کنید18
+                </a>
+            </div>
+            <div class="word-item">
+                <div class="word">منو تو</div>
+                <a href="https://d2rwmwucnr0d10.cloudfront.net/live_750.m3u8" class="word-link" target="_blank">
+                    اینجا کلیک کنید19
+                </a>
+            </div>
+            <div class="word-item">
+                <div class="word">بی بی سی</div>
+                <a href="https://vs-hls-pushb-ww-live.akamaized.net/x=3/i=urn:bbc:pips:service:bbc_persian_tv/t=3840/v=pv5/b=437056/main.m3u8" class="word-link" target="_blank">
+                    اینجا کلیک کنید20
+                </a>
+            </div>
+            <div class="word-item">
+                <div class="word">آوا سریال</div>
+                <a href="http://51.210.199.4/hls/stream.m3u8" class="word-link" target="_blank">
+                    اینجا کلیک کنید21
+                </a>
+            </div>
+            <div class="word-item">
+                <div class="word">آوا خانواده</div>
+                <a href="http://51.210.199.5/hls/stream.m3u8" class="word-link" target="_blank">
+                    اینجا کلیک کنید22
+                </a>
+            </div>
+            <div class="word-item">
+                <div class="word">پی ام سی موزیک</div>
+                <a href="https://hls.pmchd.live/hls/stream.m3u8" class="word-link" target="_blank">
+                    اینجا کلیک کنید23
+                </a>
+            </div>
+            <div class="word-item">
+                <div class="word">فارسی تی وی</div>
+                <a href="https://live.farsitv.de/live/stream_720p/index.m3u8" class="word-link" target="_blank">
+                    اینجا کلیک کنید24
+                </a>
+            </div>
+            <div class="word-item">
+                <div class="word">وُکس 1</div>
+                <a href="http://51.210.199.8/hls/stream.m3u8" class="word-link" target="_blank">
+                    اینجا کلیک کنید25
+                </a>
+            </div>
+            <div class="word-item">
+                <div class="word">وُکس 2</div>
+                <a href="http://51.210.199.9/hls/stream.m3u8" class="word-link" target="_blank">
+                    اینجا کلیک کنید26
+                </a>
+            </div>
+            <div class="word-item">
+                <div class="word">رادیو جوان</div>
+                <a href="https://stream.rjtv.stream/live/smil:rjtv.smil/playlist.m3u8" class="word-link" target="_blank">
+                    اینجا کلیک کنید27
+                </a>
+            </div>
+            <div class="word-item">
+                <div class="word">نواهنگ</div>
+                <a href="http://51.210.227.130/hls/stream.m3u8" class="word-link" target="_blank">
+                    اینجا کلیک کنید28
+                </a>
+            </div>
+            <div class="word-item">
+                <div class="word">int app</div>
+                <a href="https://livestream.5centscdn.com/itnapp/4e0ea63032b868402b61d3a35e7ca168.sdp/chunks.m3u8" class="word-link" target="_blank">
+                    اینجا کلیک کنید29
+                </a>
+            </div>
+            <div class="word-item">
+                <div class="word">اینتر نشنال</div>
+                <a href="https://live.playstop.me/1816184091/index.m3u8" class="word-link" target="_blank">
+                    اینجا کلیک کنید30
+                </a>
+            </div>
+            <div class="word-item">
+                <div class="word">اُویر تی وی</div>
+                <a href="http://51.254.225.26/hls/stream.m3u8" class="word-link" target="_blank">
+                    اینجا کلیک کنید31
+                </a>
+            </div>
+            <div class="word-item">
+                <div class="word">جم تیوی</div>
+                <a href="https://stream-live.gemonline.tv/live/gem/index.m3u8" class="word-link" target="_blank">
+                    اینجا کلیک کنید32
+                </a>
+            </div>
+            <div class="word-item">
+                <div class="word">پی ام سی آر</div>
+                <a href="http://51.210.199.29/hls/stream.m3u8" class="word-link" target="_blank">
+                    اینجا کلیک کنید33
+                </a>
+            </div>
+            <div class="word-item">
+                <div class="word">پرشیانا</div>
+                <a href="http://51.210.199.22/hls/stream.m3u8" class="word-link" target="_blank">
+                    اینجا کلیک کنید34
+                </a>
+            </div>
+            <div class="word-item">
+                <div class="word">تپش۱</div>
+                <a href="http://iptv.tapesh.tv/tapesh/playlist.m3u8" class="word-link" target="_blank">
+                    اینجا کلیک کنید35
+                </a>
+            </div>
+            <div class="word-item">
+                <div class="word">تپش۲</div>
+                <a href="http://208.113.204.104:8123/live/tapesh-live-stream/index.m3u8" class="word-link" target="_blank">
+                    اینجا کلیک کنید36
+                </a>
+            </div>
+            <div class="word-item">
+                <div class="word">ام بی سی فارسی</div>
+                <a href="https://shls-mbcpersia-prod-dub.shahid.net/out/v1/bdc7cd0d990e4c54808632a52c396946/index.m3u8" class="word-link" target="_blank">
+                    اینجا کلیک کنید37
+                </a>
+            </div>
+        
+
+        
+        <footer>
+            <p>این وبسایت یک وبسایت شخصی میباشد.</p>
+        </footer>
+    </div>
+</body>
+  </html>
